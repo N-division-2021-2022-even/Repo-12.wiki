@@ -4,4 +4,4 @@
 |Handling Trays unit|Conveyor Belt, Trays, DC Motor, Battery, Base, |Pralhad Yadawad|
 |Pouring of Soil|Soil Dispenser, Soil dispenser Stand, Stepper Motor, Motor shaft, Extended Blades attached to Shaft|Aditya Phatak, Kiran Patil|
 |Pouring of Seed|Seed Dispenser, Seed dispenser Stand, Stepper Motor, Pipe, Shaft attached to Pipe, Stand|Rahul Hegde|
-|Removal of access soil|Brush Stand|Kiran Patil|
+|Removal of access soil|Brush Stand, Plates with nut holes|Kiran Patil|
