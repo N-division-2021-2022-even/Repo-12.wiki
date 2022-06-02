@@ -1,7 +1,7 @@
 # 5.1 TABLE
 |Sub-System|Parts|Responsibilities|
 |----------|-----|----------------|
-|Handling Trays unit|Conveyor Belt, Trays|Pralhad Yadawad|
-|Pouring of Soil|Soil Dispenser, Soil dispenser Stand|Aditya Phatak|
-|Pouring of Seed|Seed Dispenser, Seed dispenser Stand|Rahul Hegde|
+|Handling Trays unit|Conveyor Belt, Trays, DC Motor, Battery, Base, |Pralhad Yadawad|
+|Pouring of Soil|Soil Dispenser, Soil dispenser Stand, Stepper Motor, Motor shaft, Extended Blades attached to Shaft|Aditya Phatak, Kiran Patil|
+|Pouring of Seed|Seed Dispenser, Seed dispenser Stand, Stepper Motor, Pipe, Shaft attached to Pipe, Stand|Rahul Hegde|
 |Removal of access soil|Brush Stand|Kiran Patil|
